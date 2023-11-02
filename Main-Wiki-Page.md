@@ -1,4 +1,4 @@
-# **Welcome to the Wiki Page of Platform Mayhem! **
+# Welcome to the Wiki Page of Platform Mayhem! 
 
 ## Game Brief
 
