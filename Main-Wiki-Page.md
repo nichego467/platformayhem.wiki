@@ -20,3 +20,7 @@ Platform Mayhem is a 2D game which is inspired by the famous mobile phone game '
 - A constant background with (moving) stars.
 
 ## Game Testing for Platform Mayhem
+
+# Starting Menu
+![image](https://github.com/nichego467/platformayhem/assets/149456247/c3f234d1-096d-45c7-a1ae-5d04a8d44639)
+
