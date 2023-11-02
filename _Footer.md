@@ -1,0 +1,1 @@
+### Platform Mayhem is a 2D game where the main character has to avoid falling platforms which could lead to his demise whilst also collecting as many gold coins as possible to clear each level.
