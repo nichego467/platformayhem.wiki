@@ -23,4 +23,13 @@ Platform Mayhem is a 2D game which is inspired by the famous mobile phone game '
 
 # Starting Menu
 ![image](https://github.com/nichego467/platformayhem/assets/149456247/c3f234d1-096d-45c7-a1ae-5d04a8d44639)
-
+# Platforms (Enemies)
+![image](https://github.com/nichego467/platformayhem/assets/149456247/b515f083-1e1c-4dd3-b1bc-f8f284bf3cfc)
+# Gold Coins
+![image](https://github.com/nichego467/platformayhem/assets/149456247/967da02d-8976-440e-97fa-56a54d96f6e0)
+# Player (Jetpack Man)
+![image](https://github.com/nichego467/platformayhem/assets/149456247/0cceef17-02b7-4c9d-8321-c53881833a36)
+# Game Over Menu
+![image](https://github.com/nichego467/platformayhem/assets/149456247/0a4c3c4a-8423-4cbc-bd19-828f62a091c0)
+# Well Done Menu
+![image](https://github.com/nichego467/platformayhem/assets/149456247/c64537cd-d398-4bba-ac5e-19c6c9b5f4f5)
